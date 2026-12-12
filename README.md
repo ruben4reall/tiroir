@@ -17,6 +17,13 @@
 
 # Tiroir
 
+> [!IMPORTANT]
+> **Tiroir is now part of [Col](https://github.com/ruben4reall/col).** Col brings the drawers to your menu bar, with
+> the rest of the island around them. Install Col, turn on "Tidy the menu bar into drawers" in Settings, Menu Bar, and
+> your drawers, profiles and look come along. This repository is archived and no longer receives updates.
+>
+> [Get Col](https://getcol.vercel.app) · [Download Col for Mac](https://github.com/ruben4reall/col/releases/latest/download/Col.dmg)
+
 **Your menu bar, in drawers.**
 
 [Website](https://gettiroir.vercel.app) · [Download for Mac](https://github.com/ruben4reall/tiroir/releases/latest/download/Tiroir.dmg) · [Changelog](CHANGELOG.md) · [Report a problem](https://github.com/ruben4reall/tiroir/issues)
